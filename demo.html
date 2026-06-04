@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local Lead Leak Audit Demo | AI Systems by Jon</title>
+  <meta name="description" content="Demo of the Local Lead Leak Audit lead magnet for AI Systems by Jon." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23b8862d'/%3E%3Cpath d='M18 42h28M18 32h28M18 22h28' stroke='%23171411' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/jon-action.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="lead-leak-audit-demo.html" aria-label="Local Lead Leak Audit demo">
+        <span>$</span><span>lead-leak-audit</span><span class="muted">/demo</span><span class="cursor"></span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="index.html">Public Audit</a>
+        <a href="#audit">Calculator</a>
+        <a href="#report">Report</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Lead magnet demo</div>
+          <h1>
+            See the money leaking
+            <span class="gold-word">before the call is booked.</span>
+          </h1>
+          <p class="hero-copy">
+            This is the type of interactive asset Jon can put in front of local service businesses. It converts "AI sounds interesting" into "I can see the leak, and I want the operator that fixes it."
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#audit">Run the demo audit</a>
+            <a class="button secondary" href="index.html">Open public audit</a>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Audit output preview">
+          <div class="terminal-top">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">audit.preview</span>
+          </div>
+          <div class="terminal-body">
+            <div class="log-row"><span class="time">input</span><span>monthly leads + average job value</span></div>
+            <div class="log-row"><span class="time">score</span><span>speed-to-lead + follow-up + no-show risk</span></div>
+            <div class="log-row"><span class="time">output</span><span>estimated monthly leak</span></div>
+            <div class="log-row"><span class="time">fix</span><span>recommended first AI operator</span></div>
+            <div class="log-row"><span class="time">cta</span><span class="done">turn the audit into a working system</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="audit">
+      <div class="shell audit-layout">
+        <div class="calculator-card">
+          <div class="kicker">Interactive calculator</div>
+          <h2>Local Lead Leak Audit</h2>
+          <p class="lead">Adjust the numbers below. The report updates live and shows the business what the first operator should fix.</p>
+
+          <div class="field">
+            <label for="leads">Monthly inbound leads <span id="leadsValue">80</span></label>
+            <input id="leads" type="range" min="10" max="300" value="80" />
+          </div>
+
+          <div class="field">
+            <label for="job">Average job value <span id="jobValue">$850</span></label>
+            <input id="job" type="range" min="100" max="5000" step="50" value="850" />
+          </div>
+
+          <div class="field">
+            <label for="slow">Slow response rate <span id="slowValue">35%</span></label>
+            <input id="slow" type="range" min="0" max="90" value="35" />
+          </div>
+
+          <div class="field">
+            <label for="unreached">Leads never followed up <span id="unreachedValue">18%</span></label>
+            <input id="unreached" type="range" min="0" max="80" value="18" />
+          </div>
+
+          <div class="field">
+            <label for="noshow">No-show or ghost rate <span id="noshowValue">20%</span></label>
+            <input id="noshow" type="range" min="0" max="70" value="20" />
+          </div>
+
+          <div class="field">
+            <label for="booking">Current booking rate <span id="bookingValue">25%</span></label>
+            <input id="booking" type="range" min="5" max="80" value="25" />
+          </div>
+        </div>
+
+        <aside class="result-card" id="report" aria-label="Lead Leak Audit report">
+          <div class="kicker">Demo result page</div>
+          <div class="score-ring">
+            <div>
+              <strong id="score">62</strong>
+              <span>LEAD LEAK SCORE</span>
+            </div>
+          </div>
+
+          <div class="leak-number">
+            <strong id="monthlyLeak">$0</strong>
+            <span>estimated monthly revenue leak</span>
+          </div>
+
+          <div class="bar-stack">
+            <div class="bar-row">
+              <header><span>Slow response leak</span><span id="responseLeak">$0</span></header>
+              <div class="bar" id="responseBar"><span></span></div>
+            </div>
+            <div class="bar-row">
+              <header><span>Follow-up leak</span><span id="followupLeak">$0</span></header>
+              <div class="bar" id="followupBar"><span></span></div>
+            </div>
+            <div class="bar-row">
+              <header><span>No-show leak</span><span id="showLeak">$0</span></header>
+              <div class="bar" id="showBar"><span></span></div>
+            </div>
+          </div>
+
+          <div class="mini-note">
+            <strong id="recommendation">Recommended first operator: instant capture and speed-to-lead layer.</strong>
+            <br />
+            If we recover only 42% of the visible leak, this business could recover <strong id="recoverable">$0</strong>/month or <strong id="annualRecoverable">$0</strong>/year.
+          </div>
+
+          <div class="hero-actions">
+            <a class="button" href="index.html#audit">Turn this into a working operator</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="section-head">
+          <div class="eyebrow">Why this helps Jon sell</div>
+          <h2>The prospect does not buy AI. They buy back the revenue they can now see.</h2>
+          <p>
+            The audit makes the hidden cost visible. Then the AI Lead-to-Booked Operator becomes the obvious next step instead of a vague technology project.
+          </p>
+        </div>
+
+        <div class="summary-grid">
+          <article class="plan-card">
+            <div class="kicker">Before</div>
+            <h3>"Do you need AI?"</h3>
+            <p>The owner has to imagine the value and compare Jon against every automation provider.</p>
+          </article>
+          <article class="plan-card">
+            <div class="kicker">After</div>
+            <h3>"Here is the leak."</h3>
+            <p>The owner sees missed bookings, slow follow-up, and no-shows as a financial problem.</p>
+          </article>
+          <article class="plan-card">
+            <div class="kicker">Close</div>
+            <h3>"Install the operator."</h3>
+            <p>The paid offer becomes a specific system to recover the measured leak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">Local Lead Leak Audit demo for AI Systems by Jon.</div>
+  </footer>
+
+  <script src="assets/jon-lead-leak.js"></script>
+</body>
+</html>

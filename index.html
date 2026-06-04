@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Local Lead Leak Audit | AI Systems by Jon</title>
+  <meta name="description" content="See where slow response, weak follow-up, and no-shows may be costing your local service business booked jobs." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23b8862d'/%3E%3Cpath d='M18 42h28M18 32h28M18 22h28' stroke='%23171411' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/jon-action.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="index.html" aria-label="Free Local Lead Leak Audit">
+        <span>$</span><span>local-lead-leak-audit</span><span class="muted">/free</span><span class="cursor"></span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#audit">Run Audit</a>
+        <a href="#how">How It Works</a>
+        <a href="demo.html">Demo Version</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Free diagnostic for local service businesses</div>
+          <h1>
+            Find the leads that never become
+            <span class="gold-word">booked jobs.</span>
+          </h1>
+          <p class="hero-copy">
+            Most local businesses do not need more AI noise. They need to know whether slow response, manual follow-up, missed calls, and no-shows are quietly costing them revenue. Run the audit, see the leak, and get the first system worth fixing.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#audit">Run My Lead Leak Audit</a>
+            <a class="button secondary" href="#how">See what you get</a>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Audit promise">
+          <div class="terminal-top">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">lead.recovery.preview</span>
+          </div>
+          <div class="terminal-body">
+            <div class="log-row"><span class="time">step 01</span><span>enter monthly leads + job value</span></div>
+            <div class="log-row"><span class="time">step 02</span><span>estimate response, follow-up, and no-show leakage</span></div>
+            <div class="log-row"><span class="time">step 03</span><span>see monthly revenue at risk</span></div>
+            <div class="log-row"><span class="time">step 04</span><span>get the first operator recommendation</span></div>
+            <div class="log-row"><span class="time">step 05</span><span class="done">request a full audit snapshot</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="audit">
+      <div class="shell audit-layout">
+        <div class="calculator-card">
+          <div class="kicker">Run the audit</div>
+          <h2>Your Lead Leak Score</h2>
+          <p class="lead">Use rough numbers. The goal is not accounting precision. The goal is to see whether the leak is worth fixing.</p>
+
+          <div class="field">
+            <label for="leads">Monthly inbound leads <span id="leadsValue">80</span></label>
+            <input id="leads" type="range" min="10" max="300" value="80" />
+          </div>
+
+          <div class="field">
+            <label for="job">Average job value <span id="jobValue">$850</span></label>
+            <input id="job" type="range" min="100" max="5000" step="50" value="850" />
+          </div>
+
+          <div class="field">
+            <label for="slow">Slow response rate <span id="slowValue">35%</span></label>
+            <input id="slow" type="range" min="0" max="90" value="35" />
+          </div>
+
+          <div class="field">
+            <label for="unreached">Leads never followed up <span id="unreachedValue">18%</span></label>
+            <input id="unreached" type="range" min="0" max="80" value="18" />
+          </div>
+
+          <div class="field">
+            <label for="noshow">No-show or ghost rate <span id="noshowValue">20%</span></label>
+            <input id="noshow" type="range" min="0" max="70" value="20" />
+          </div>
+
+          <div class="field">
+            <label for="booking">Current booking rate <span id="bookingValue">25%</span></label>
+            <input id="booking" type="range" min="5" max="80" value="25" />
+          </div>
+        </div>
+
+        <aside class="result-card" id="report" aria-label="Lead Leak Audit report">
+          <div class="kicker">Your result</div>
+          <div class="score-ring">
+            <div>
+              <strong id="score">75</strong>
+              <span>LEAD LEAK SCORE</span>
+            </div>
+          </div>
+
+          <div class="leak-number">
+            <strong id="monthlyLeak">$0</strong>
+            <span>estimated monthly revenue leak</span>
+          </div>
+
+          <div class="bar-stack">
+            <div class="bar-row">
+              <header><span>Slow response leak</span><span id="responseLeak">$0</span></header>
+              <div class="bar" id="responseBar"><span></span></div>
+            </div>
+            <div class="bar-row">
+              <header><span>Follow-up leak</span><span id="followupLeak">$0</span></header>
+              <div class="bar" id="followupBar"><span></span></div>
+            </div>
+            <div class="bar-row">
+              <header><span>No-show leak</span><span id="showLeak">$0</span></header>
+              <div class="bar" id="showBar"><span></span></div>
+            </div>
+          </div>
+
+          <div class="mini-note">
+            <strong id="recommendation">Recommended first operator: instant capture and speed-to-lead layer.</strong>
+            <br />
+            Recovering only 42% of this visible leak could mean <strong id="recoverable">$0</strong>/month or <strong id="annualRecoverable">$0</strong>/year back in the business.
+          </div>
+
+          <form class="form-card" id="auditRequest">
+            <h3>Get the full audit snapshot</h3>
+            <p>Send your result and receive the first operator recommendation for your business.</p>
+            <div class="input-grid">
+              <input name="name" type="text" placeholder="Name" required />
+              <input name="email" type="email" placeholder="Email" required />
+              <input name="website" type="url" placeholder="Website URL" />
+              <input name="phone" type="tel" placeholder="Phone" />
+              <textarea name="note" placeholder="What happens when a new lead comes in today?"></textarea>
+            </div>
+            <button class="button" type="submit">Send My Audit Snapshot</button>
+            <div class="status" id="leadStatus"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="shell">
+        <div class="section-head">
+          <div class="eyebrow">What this audit shows</div>
+          <h2>Three leaks. One first system to fix.</h2>
+          <p>A local owner should not need to understand agents, RAG, n8n, or APIs. They should understand where the money is leaking.</p>
+        </div>
+        <div class="summary-grid">
+          <article class="plan-card">
+            <div class="kicker">Leak 01</div>
+            <h3>Slow response</h3>
+            <p>How many good leads cool off because nobody responds while intent is highest.</p>
+          </article>
+          <article class="plan-card">
+            <div class="kicker">Leak 02</div>
+            <h3>Weak follow-up</h3>
+            <p>How many prospects never get a second, third, or fourth touch before they choose someone else.</p>
+          </article>
+          <article class="plan-card">
+            <div class="kicker">Leak 03</div>
+            <h3>No-shows</h3>
+            <p>How many booked opportunities disappear because confirmation and reminders are manual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">AI Systems by Jon. Free Local Lead Leak Audit for local service businesses.</div>
+  </footer>
+
+  <script src="assets/jon-lead-leak.js"></script>
+</body>
+</html>
